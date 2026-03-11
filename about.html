@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me - AI Engineer Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .nav-link:hover {
+            color: #4f46e5;
+        }
+        .interest-icon {
+            transition: transform 0.3s ease;
+        }
+        .interest-icon:hover {
+            transform: scale(1.1);
+        }
+        .achievement-card {
+            transition: all 0.3s ease;
+        }
+        .achievement-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-900">
+    <header class="bg-white shadow-md py-4">
+        <div class="container mx-auto px-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-indigo-700">John Doe - AI Engineer</h1>
+            <nav class="space-x-6">
+                <a href="index.html" class="nav-link font-medium">Home</a>
+                <a href="projects.html" class="nav-link font-medium">Projects</a>
+                <a href="education.html" class="nav-link font-medium">Education</a>
+                <a href="skills.html" class="nav-link font-medium">Skills</a>
+                <a href="about.html" class="nav-link font-medium">About Me</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-10">
+        <div class="max-w-4xl mx-auto">
+            <div class="bg-white rounded-lg shadow-lg overflow-hidden mb-10">
+                <div class="md:flex">
+                    <div class="md:w-1/3 bg-indigo-50 p-8 flex flex-col items-center justify-center">
+                        <img src="https://picsum.photos/200/200?person" alt="Profile picture of John Doe, an AI engineer" class="rounded-full mb-6 border-4 border-indigo-500">
+                        <h2 class="text-2xl font-bold text-center mb-2">John Doe</h2>
+                        <p class="text-indigo-600 text-center mb-6">Senior AI Engineer</p>
+                        <div class="flex space-x-4">
+                            <a href="#" class="text-indigo-600 hover:text-indigo-800">
+                                <i class="fab fa-linkedin-in text-xl"></i>
+                            </a>
+                            <a href="#" class="text-indigo-600 hover:text-indigo-800">
+                                <i class="fab fa-github text-xl"></i>
+                            </a>
+                            <a href="#" class="text-indigo-600 hover:text-indigo-800">
+                                <i class="fas fa-envelope text-xl"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="md:w-2/3 p-8">
+                        <h3 class="text-2xl font-bold mb-4">Professional Summary</h3>
+                        <p class="mb-4 text-gray-700 leading-relaxed">
+                            I am a dedicated AI Engineer with over 6 years of experience in developing cutting-edge artificial intelligence solutions. 
+                            My expertise spans across machine learning, deep learning, natural language processing, and computer vision domains.
+                        </p>
+                        <p class="mb-4 text-gray-700 leading-relaxed">
+                            With a strong foundation in both theoretical concepts and practical implementation, I specialize in transforming complex 
+                            business problems into innovative AI-driven solutions that deliver measurable impact.
+                        </p>
+                        <div class="mt-6">
+                            <h4 class="text-lg font-semibold mb-3">Contact Information</h4>
+                            <ul class="space-y-2">
+                                <li class="flex items-center">
+                                    <i class="fas fa-envelope mr-3 text-indigo-600"></i>
+                                    <span>john.doe@example.com</span>
+                                </li>
+                                <li class="flex items-center">
+                                    <i class="fas fa-map-marker-alt mr-3 text-indigo-600"></i>
+                                    <span>San Francisco, California</span>
+                                </li>
+                                <li class="flex items-center">
+                                    <i class="fas fa-phone mr-3 text-indigo-600"></i>
+                                    <span>+1 (555) 123-4567</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-10">
+                <div class="bg-white p-6 rounded-lg shadow-lg">
+                    <h3 class="text-xl font-bold mb-4 pb-2 border-b">Career Highlights</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
+                            <span>Led development of NLP chatbot serving 1M+ users at TechCorp</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
+                            <span>Pioneered computer vision solution reducing inspection errors by 85%</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
+                            <span>Published 15+ research papers in top-tier AI conferences</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
+                            <span>Mentored 20+ junior engineers in AI best practices</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow-lg">
+                    <h3 class="text-xl font-bold mb-4 pb-2 border-b">Personal Interests</h3>
+                    <div class="grid grid-cols-3 gap-4 text-center">
+                        <div class="interest-icon">
+                            <i class="fas fa-book-reader text-3xl text-indigo-600 mb-2"></i>
+                            <p>Reading</p>
+                        </div>
+                        <div class="interest-icon">
+                            <i class="fas fa-mountain text-3xl text-indigo-600 mb-2"></i>
+                            <p>Hiking</p>
+                        </div>
+                        <div class="interest-icon">
+                            <i class="fas fa-chess-knight text-3xl text-indigo-600 mb-2"></i>
+                            <p>Chess</p>
+                        </div>
+                        <div class="interest-icon">
+                            <i class="fas fa-music text-3xl text-indigo-600 mb-2"></i>
+                            <p>Music</p>
+                        </div>
+                        <div class="interest-icon">
+                            <i class="fas fa-camera text-3xl text-indigo-600 mb-2"></i>
+                            <p>Photography</p>
+                        </div>
+                        <div class="interest-icon">
+                            <i class="fas fa-swimmer text-3xl text-indigo-600 mb-2"></i>
+                            <p>Swimming</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white p-8 rounded-lg shadow-lg">
+                <h3 class="text-2xl font-bold mb-6">Philosophy & Approach</h3>
+                <blockquote class="border-l-4 border-indigo-500 pl-6 italic text-gray-700 mb-6">
+                    "I believe in building AI systems that are not just technically sound but also ethically responsible and human-centric. 
+                    Every algorithm should serve humanity's betterment while respecting privacy and fairness."
+                </blockquote>
+                <p class="text-gray-700 leading-relaxed mb-4">
+                    My approach to AI development combines rigorous scientific methodology with creative problem-solving. 
+                    I emphasize iterative experimentation, continuous learning, and collaborative innovation to build robust 
+                    solutions that adapt to evolving requirements.
+                </p>
+                <p class="text-gray-700

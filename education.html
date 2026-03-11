@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Education - AI Engineer Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .nav-link:hover {
+            color: #4f46e5;
+        }
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -10px;
+            top: 8px;
+            width: 16px;
+            height: 16px;
+            background-color: #6366f1;
+            border-radius: 50%;
+            border: 4px solid white;
+            box-shadow: 0 0 0 2px #6366f1;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-900">
+    <header class="bg-white shadow-md py-4">
+        <div class="container mx-auto px-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-indigo-700">John Doe - AI Engineer</h1>
+            <nav class="space-x-6">
+                <a href="index.html" class="nav-link font-medium">Home</a>
+                <a href="projects.html" class="nav-link font-medium">Projects</a>
+                <a href="education.html" class="nav-link font-medium">Education</a>
+                <a href="skills.html" class="nav-link font-medium">Skills</a>
+                <a href="about.html" class="nav-link font-medium">About Me</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-10">
+        <h2 class="text-3xl font-bold mb-8 text-center">Education Background</h2>
+        
+        <div class="max-w-3xl mx-auto">
+            <!-- Education Item 1 -->
+            <div class="relative pl-8 pb-10 border-l-2 border-indigo-200 timeline-item">
+                <div class="mb-2">
+                    <span class="inline-block px-3 py-1 text-sm font-semibold text-indigo-700 bg-indigo-100 rounded-full">2020 - 2022</span>
+                </div>
+                <h3 class="text-xl font-bold">Master of Science in Artificial Intelligence</h3>
+                <p class="text-lg text-indigo-600">Stanford University</p>
+                <p class="mt-2 text-gray-600">
+                    Specialized in deep learning, computer vision, and natural language processing. 
+                    Completed thesis on "Efficient Transformers for Real-Time Applications".
+                </p>
+            </div>
+            
+            <!-- Education Item 2 -->
+            <div class="relative pl-8 pb-10 border-l-2 border-indigo-200 timeline-item">
+                <div class="mb-2">
+                    <span class="inline-block px-3 py-1 text-sm font-semibold text-indigo-700 bg-indigo-100 rounded-full">2016 - 2020</span>
+                </div>
+                <h3 class="text-xl font-bold">Bachelor of Engineering in Computer Science</h3>
+                <p class="text-lg text-indigo-600">MIT</p>
+                <p class="mt-2 text-gray-600">
+                    Focused on algorithms, data structures, and software engineering principles. 
+                    Graduated with honors and completed several AI-related coursework projects.
+                </p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-white py-6 mt-12 border-t">
+        <div class="container mx-auto px-4 text-center text-gray-600">
+            &copy; 2026 John Doe. All rights reserved.
+        </div>
+    </footer>
+</body>
+</html>
